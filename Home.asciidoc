@@ -1,0 +1,5 @@
+# Tobi's CaImAn wiki!
+
+## Generating movies
+
+Use the function `cm.movie()` to generate a movie out of a matrix.
