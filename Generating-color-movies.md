@@ -1,5 +1,5 @@
 ---
-**Warning**
+:warning: **Warning**
 
 There is a function `cnm.estimates.make_color_movie()`, which doesn't work properly. The documentation says that it will be merged with the  `play_movie()` method of the `estimates` class.
 
